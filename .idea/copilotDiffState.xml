@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/README.md">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/README.md" />
+              <option name="originalContent" value="# Vending Machine Design Patterns&#10;&#10;This project implements a vending machine in Java using standard design patterns:&#10;&#10;- **State**: `ReadyState`, `ProcessingPayment`, `DispensingState`, `OutOfStockState`&#10;- **Strategy**: `CashPayment`, `EWalletPayment`&#10;- **Factory**: `DrinkFactory`&#10;- **Observer**: `StockObserver`, `AdminNotification`&#10;&#10;## Run&#10;&#10;```powershell&#10;mvn test&#10;mvn exec:java -Dexec.mainClass=org.example.Main&#10;```&#10;&#10;If you only want to see the console demo, run `Main` from your IDE.&#10;&#10;" />
+              <option name="updatedContent" value="# Vending Machine Design Patterns&#10;&#10;This project implements a vending machine in Java using standard design patterns:&#10;&#10;- **State**: `ReadyState`, `ProcessingPayment`, `DispensingState`, `OutOfStockState`&#10;- **Strategy**: `CashPayment`, `EWalletPayment`&#10;- **Factory**: `DrinkFactory`&#10;- **Observer**: `StockObserver`, `AdminNotification`&#10;&#10;## Run&#10;&#10;```powershell&#10;mvn test&#10;java -cp target/classes org.example.Main&#10;```&#10;&#10;If you only want to see the console demo, run `Main` from your IDE.&#10;&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
